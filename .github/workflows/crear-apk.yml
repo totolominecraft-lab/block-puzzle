@@ -27,7 +27,7 @@ jobs:
           node-version: '20'
 
       - name: Preparar Android
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
 
       - name: Crear proyecto Android
         run: |
